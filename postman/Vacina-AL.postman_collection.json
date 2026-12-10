@@ -1,0 +1,21 @@
+{
+  "info": {
+    "name": "Vacina AL - API em português",
+    "description": "Testes dos serviços de municípios e pontos de vacinação de Alagoas.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar todos os municípios",
+      "request": { "method": "GET", "header": [], "url": "http://localhost:8080/cidades" }
+    },
+    {
+      "name": "Consultar município pelo código",
+      "request": { "method": "GET", "header": [], "url": "http://localhost:8080/cidades/1" }
+    },
+    {
+      "name": "Listar pontos de vacinação de um município",
+      "request": { "method": "GET", "header": [], "url": "http://localhost:8080/pontos-vacinacao/1" }
+    }
+  ]
+}

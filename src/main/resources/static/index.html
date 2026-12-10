@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vacina AL - Pontos de vacinação</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Vacina AL</h1>
+    <p>Consulte os pontos de vacinação nos municípios de Alagoas</p>
+  </header>
+  <main>
+    <section class="painel">
+      <h2>Consultar pontos de vacinação</h2>
+      <label for="cidade">Selecione um município</label>
+      <select id="cidade">
+        <option value="">Carregando municípios...</option>
+      </select>
+      <button id="consultar">Consultar</button>
+      <p id="aviso" role="status"></p>
+    </section>
+    <section>
+      <h2>Pontos encontrados</h2>
+      <div id="resultado" class="grade"></div>
+    </section>
+  </main>
+  <footer>Projeto acadêmico — API de vacinação de Alagoas</footer>
+  <script src="aplicacao.js"></script>
+</body>
+</html>

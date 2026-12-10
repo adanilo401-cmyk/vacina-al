@@ -1,0 +1,14 @@
+
+# Arquivos compilados
+target/
+
+# Configurações de IDE
+.idea/
+*.iml
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
